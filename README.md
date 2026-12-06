@@ -134,6 +134,15 @@ The kit renews itself: **Make signing kit** checks on the 3rd of each month
 and makes a new one when the profile has under 45 days left, then opens an
 issue here (GitHub emails it). Load the new files into Feather and re-sign.
 
+### Apps that need special capabilities
+
+Feather and **Sign from link** use the wildcard kit, which can't carry
+capabilities such as Extended Virtual Address Space or Increased Memory Limit.
+For those: on developer.apple.com make an explicit App ID for the app's bundle
+ID with the capabilities ticked, and an **Ad Hoc** profile for it. Then run
+**Sign with app profile** (Actions) with the .ipa's link and a short name. It
+signs with that profile's entitlements and puts the app on the install page.
+
 ### Install links for friends
 
 1. In Feather, sign the app and export the signed `.ipa` to Files.
